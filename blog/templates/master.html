@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Blog Website</title>
+</head>
+
+<body>
+
+    <h1>Django Blog</h1>
+
+    <a href="/">Home</a> |
+    <a href="/users/">Users</a> |
+    <a href="/blogs/">Blogs</a> |
+    <a href="/comments/">Comments</a> |
+    <a href="/categories/">Categories</a>
+
+    <hr>
+
+    {% block content %}
+    {% endblock %}
+
+    {% if request.path != '/' %}
+
+        <br>
+
+        <a href="/">
+            <button>Home Page </button>
+        </a>
+
+    {% endif %}
+
+    <hr>
+
+</body>
+</html>
